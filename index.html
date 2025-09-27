@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vee Sheng - Self Introduction</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', Arial, sans-serif;
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 500px;
+            margin: 60px auto;
+            background: #fff;
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(44, 62, 80, 0.15);
+            padding: 40px 32px 32px 32px;
+            text-align: center;
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            object-fit: contain;
+            border-radius: 50%;
+            box-shadow: 0 4px 16px rgba(44, 62, 80, 0.12);
+            margin-bottom: 24px;
+            background: #f5f6fa;
+        }
+        h1 {
+            font-family: 'Montserrat', Arial, sans-serif;
+            font-size: 2.2rem;
+            color: #2d3436;
+            margin-bottom: 12px;
+        }
+        p {
+            font-size: 1.1rem;
+            color: #636e72;
+            margin-bottom: 28px;
+        }
+        .link-btn {
+            display: block;
+            background: linear-gradient(90deg, #6c5ce7 0%, #00b894 100%);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 32px;
+            font-size: 1rem;
+            font-family: 'Montserrat', Arial, sans-serif;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(44, 62, 80, 0.10);
+            transition: background 0.3s, transform 0.2s;
+            margin: 0 auto 18px auto;
+            text-decoration: none;
+            width: fit-content;
+        }
+        .link-btn:hover {
+            background: linear-gradient(90deg, #00b894 0%, #6c5ce7 100%);
+            transform: translateY(-2px) scale(1.04);
+        }
+        .btn {
+            background: linear-gradient(90deg, #0984e3 0%, #00b894 100%);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 32px;
+            font-size: 1rem;
+            font-family: 'Montserrat', Arial, sans-serif;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(44, 62, 80, 0.10);
+            transition: background 0.3s, transform 0.2s;
+        }
+        .btn:hover {
+            background: linear-gradient(90deg, #00b894 0%, #0984e3 100%);
+            transform: translateY(-2px) scale(1.04);
+        }
+        .message {
+            margin-top: 24px;
+            font-size: 1.1rem;
+            color: #00b894;
+            font-weight: 600;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="GitHub-Logo.png" alt="Profile" class="profile-img">
+        <h1>Hello, I'm Vee Sheng</h1>
+        <p>
+            Welcome to my personal introduction website!<br>
+            I'm passionate about technology, creativity, and continuous learning.<br>
+            I enjoy building beautiful web experiences and exploring new ideas.<br>
+            Let's connect and create something amazing together!
+        </p>
+        <a href="https://github.com/veesheng" target="_blank" class="link-btn">Visit my GitHub</a>
+        <button class="btn" onclick="showMessage()">Say Hi!</button>
+        <div class="message" id="greetMsg">👋 Hi there! Thanks for visiting my website.</div>
+    </div>
+    <script>
+        function showMessage() {
+            var msg = document.getElementById('greetMsg');
+            msg.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
